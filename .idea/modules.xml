@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/CalculatorMod.iml" filepath="$PROJECT_DIR$/CalculatorMod.iml" />
+      <module fileurl="file://$PROJECT_DIR$/calculator.app/calculator.app.iml" filepath="$PROJECT_DIR$/calculator.app/calculator.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/calculator.model/calculator.model.iml" filepath="$PROJECT_DIR$/calculator.model/calculator.model.iml" />
+      <module fileurl="file://$PROJECT_DIR$/calculator.operations/calculator.operations.iml" filepath="$PROJECT_DIR$/calculator.operations/calculator.operations.iml" />
+      <module fileurl="file://$PROJECT_DIR$/calculator.test/calculator.test.iml" filepath="$PROJECT_DIR$/calculator.test/calculator.test.iml" />
+    </modules>
+  </component>
+</project>
