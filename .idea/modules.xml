@@ -4,6 +4,7 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/CalculatorMod.iml" filepath="$PROJECT_DIR$/CalculatorMod.iml" />
       <module fileurl="file://$PROJECT_DIR$/calculator.app/calculator.app.iml" filepath="$PROJECT_DIR$/calculator.app/calculator.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/calculator.audit/calculator.audit.iml" filepath="$PROJECT_DIR$/calculator.audit/calculator.audit.iml" />
       <module fileurl="file://$PROJECT_DIR$/calculator.model/calculator.model.iml" filepath="$PROJECT_DIR$/calculator.model/calculator.model.iml" />
       <module fileurl="file://$PROJECT_DIR$/calculator.operations/calculator.operations.iml" filepath="$PROJECT_DIR$/calculator.operations/calculator.operations.iml" />
       <module fileurl="file://$PROJECT_DIR$/calculator.test/calculator.test.iml" filepath="$PROJECT_DIR$/calculator.test/calculator.test.iml" />

@@ -8,5 +8,6 @@
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
     <orderEntry type="module" module-name="calculator.model" />
+    <orderEntry type="module" module-name="calculator.audit" />
   </component>
 </module>
