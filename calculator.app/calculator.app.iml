@@ -6,8 +6,11 @@
       <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
+    <orderEntry type="module" module-name="calculator.sqrt" scope="RUNTIME" />
     <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module" module-name="calculator.addition" scope="RUNTIME" />
     <orderEntry type="module" module-name="calculator.operations" />
     <orderEntry type="module" module-name="calculator.model" />
+    <orderEntry type="module" module-name="calculator.spi" />
   </component>
 </module>
